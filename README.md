@@ -104,4 +104,4 @@ The calendar event must have "PM Coffee Time" in its title.
 
 ---
 
-Built by [Mykola Kalakutskyi](https://github.com/hanizex): Senior Delivery Manager, organiser and host of PM Coffee Time. [LinkedIn](https://linkedin.com/in/hanizex)
+Built by [Mykola Kalakutskyi](https://github.com/hanizex): Senior Delivery Manager, organiser and host of PM Coffee Time. [mykola.pp.ua](https://mykola.pp.ua) · [LinkedIn](https://linkedin.com/in/hanizex)
